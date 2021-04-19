@@ -6,4 +6,4 @@
 Chrome でしか動きません。
 
 ## ああああ
-[こちら](Result)
+[こちら](Results)
